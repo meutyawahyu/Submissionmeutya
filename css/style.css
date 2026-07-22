@@ -1,0 +1,322 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+section {
+    scroll-margin-top: 150px;
+}
+
+body{
+    font-family:'Quicksand',sans-serif;
+    background:#ffffff;
+    color:#222;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.navbar-container{
+    width:100%;
+    background:rgb(116, 8, 8);
+    padding:15px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo img{
+    width:170px;
+    display:block;
+}
+
+.nav-list ul{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+.nav-list a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:10px 18px;
+    border-radius:999px;
+    transition:.3s;
+}
+
+.nav-list a:hover{
+    background:rgb(14,46,107);
+}
+
+main{
+
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:40px;
+    padding:40px;
+    align-items:flex-start;
+}
+
+article{
+    flex:3;
+}
+
+aside{
+    flex:1;
+}
+
+.content{
+    margin-bottom:50px;
+
+}
+
+.title{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.content-description h2{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:rgb(122,8,8);
+}
+
+.content-description p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 30px;
+    border:none;
+    border-radius:999px;
+    background:rgb(122,8,8);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:rgb(14,46,107);
+}
+
+
+
+.content-image{
+    display:flex;
+    justify-content:center;
+    position:sticky;
+    top:120px;
+}
+
+.content-image img{
+    width:100%;
+    max-width:380px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.card{
+    background:rgb(122,8,8);
+    color:white;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:35px;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+.isi-description{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.isi-description img{
+    width:230px;
+    border-radius:10px;
+    flex-shrink:0;
+}
+
+.isi-description p{
+    color:white;
+    line-height:1.8;
+}
+
+
+footer{
+    margin-top:auto;
+    background:rgb(122,8,8);
+}
+
+.social-media ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:35px;
+    list-style:none;
+    padding:20px;
+}
+
+.social-media a{
+    color:white;
+    font-size:28px;
+    transition:.3s;
+}
+
+.social-media a:hover{
+    color:rgb(14,46,107);
+}
+
+
+@media screen and (max-width:992px){
+
+main{
+    padding:30px;
+    gap:30px;
+}
+
+.title{
+    font-size:3rem;
+}
+
+.content-image img{
+    max-width:300px;
+}
+
+.isi-description{
+    gap:18px;
+}
+
+.isi-description img{
+    width:180px;
+}
+
+}
+
+@media screen and (max-width:768px){
+
+.navbar-container{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+}
+
+.logo img{
+    width:150px;
+}
+
+.nav-list ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.nav-list a{
+    font-size:14px;
+    padding:8px 15px;
+}
+
+main{
+    flex-direction:column;
+    padding:20px;
+}
+
+aside{
+    order:-1;
+}
+
+.content-image{
+    position:static;
+    margin-bottom:30px;
+
+}
+
+.content-image img{
+    width:230px;
+
+}
+
+.title{
+    font-size:2.3rem;
+    text-align:center;
+}
+
+.content-description h2{
+    font-size:1.7rem;
+    text-align:center;
+}
+
+.content-description p{
+    font-size:16px;
+}
+
+.isi-description{
+    flex-direction:column;
+    text-align:center;
+}
+
+.isi-description img{
+    width:220px;
+}
+
+.isi-description p{
+    text-align:left;
+}
+
+button{
+    display:block;
+    margin:25px auto 0;
+}
+
+}
+
+@media screen and (max-width:480px){
+
+.logo img{
+    width:130px;
+}
+
+.title{
+    font-size:2rem;
+}
+
+.content-description h2{
+    font-size:1.5rem;
+}
+
+.content-description p{
+    font-size:15px;
+    line-height:1.7;
+}
+
+.isi-description img{
+    width:180px;
+}
+
+.social-media ul{
+    gap:20px;
+}
+
+.social-media a{
+    font-size:22px;
+}
+}
